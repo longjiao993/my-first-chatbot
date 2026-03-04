@@ -1,0 +1,22 @@
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+
+<script type="module">
+  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+  createChat({
+    webhookUrl: 'https://cis402.app.n8n.cloud/webhook/76f8eee3-59c3-4139-907b-bb955ebcc717/chat',
+    mode: 'window', // Opens as a chat bubble/window
+    showWelcomeScreen: true,
+    initialMessages: [
+      'Hi there! 👋',
+      'How can I help you today?'
+    ],
+    i18n: {
+      en: {
+        title: 'Assistant',
+        subtitle: 'Online',
+        inputPlaceholder: 'Type your message...',
+      },
+    },
+  });
+</script>
