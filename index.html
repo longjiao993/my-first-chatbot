@@ -1,22 +1,27 @@
-<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>n8n Chatbot</title>
+    <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+</head>
+<body style="margin: 0; background-color: #f4f7f6;">
 
-<script type="module">
-  import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+    <script type="module">
+        import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
 
-  createChat({
-    webhookUrl: 'https://cis402.app.n8n.cloud/webhook/76f8eee3-59c3-4139-907b-bb955ebcc717/chat',
-    mode: 'window', // Opens as a chat bubble/window
-    showWelcomeScreen: true,
-    initialMessages: [
-      'Hi there! 👋',
-      'How can I help you today?'
-    ],
-    i18n: {
-      en: {
-        title: 'Assistant',
-        subtitle: 'Online',
-        inputPlaceholder: 'Type your message...',
-      },
-    },
-  });
-</script>
+        createChat({
+            webhookUrl: 'https://cis402.app.n8n.cloud/webhook/76f8eee3-59c3-4139-907b-bb955ebcc717/chat',
+            streaming: true, 
+            mode: 'window',
+            showWelcomeScreen: true,
+            title: 'n8n Assistant',
+            initialMessages: ['Hi! I am ready to help.'],
+            style: {
+                '--chat--color--primary': '#ff6d5a',
+            }
+        });
+    </script>
+</body>
+</html>
